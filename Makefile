@@ -43,6 +43,7 @@ Ignore += $(wildcard *.pdf)
 
 ######################################################################
 
+### Don't copy directly to current (not tracked or archived)
 ### CHECK a dependency exists, default is in/bmo.pdf
 current.pdf: $(wildcard in/Card*.PDF in/bmo*.pdf in/BMO*.pdf)
 	$(copy)
@@ -149,7 +150,7 @@ Sources += Makefile
 Ignore += makestuff
 msrepo = https://github.com/dushoff
 
-Makefile: makestuff/03.stamp
+Makefile: makestuff/04.stamp
 makestuff/%.stamp: | makestuff
 	- $(RM) makestuff/*.stamp
 	cd makestuff && $(MAKE) pull
