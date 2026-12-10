@@ -119,8 +119,8 @@ pcard.pdf: in/receipts.mk $(files)
 
 ## CHANGE date and dtarget to submit
 
-## Sep submitted to Michelle 2026 Oct 14 (Wed)
-out/dushoff2026Sep.pdf: pcard.pdf
+## Oct submitted to Michelle ???
+out/dushoff2026Oct.pdf: pcard.pdf
 	$(copy)
 
 ######################################################################
