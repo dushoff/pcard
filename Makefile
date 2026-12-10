@@ -15,10 +15,11 @@ Sources += notes.md todo.md flow.md cloud.md
 
 ######################################################################
 
-Makefile: 2610.month
+## Start by updating month
+Makefile: 2611.month
 mirrors += out cloud
-tmirrors += 2610
-oldmirrors += 2601 2602 2603 2604 2605 2606 2607 2608 2609
+tmirrors += 2611
+oldmirrors += 2605 2606 2607 2608 2609 2610
 mirrors += $(tmirrors)
 
 ## Old stuff is living _only_ in the cloud (and the history) for now, witg?
@@ -101,7 +102,7 @@ bill.pdf: mark.pdf | in/mark.mk
 
 ## in/equip.pdf
 ## in/meeting.pdf
-## in/late.pdf
+## in/late.pdf ## https://docs.google.com/document/u/0/?q=lost%20receipt
 
 ## Wondering if these included files should be PRECIOUS? Are they dropped?
 ## Needed to delete two empty .mk files today. WHYY?
@@ -119,8 +120,8 @@ pcard.pdf: in/receipts.mk $(files)
 
 ## CHANGE date and dtarget to submit
 
-## Oct submitted to Michelle ???
-out/dushoff2026Oct.pdf: pcard.pdf
+## Oct, Nov submitted to Michelle 2026 Dec 10 (Thu)
+out/dushoff2026Nov.pdf: pcard.pdf
 	$(copy)
 
 ######################################################################
